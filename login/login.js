@@ -112,7 +112,7 @@ function handleSubmit(e) {
       
       // Redirect to the dashboard
       setTimeout(() => {
-        window.location.href = "/homepage/KaiXin.html"; 
+        window.location.href = "homepage/KaiXin.html"; 
       }, 1000);
       
     } else {
